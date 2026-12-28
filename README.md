@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=200&section=header&text=Muhammad%20Sajjad&fontSize=56&fontColor=F0F6FC&fontAlignY=38&desc=CS%20Undergrad%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20AI%20%26%20Automation%20Engineer&descSize=18&descAlignY=60&animation=fadeIn" width="100%" />
-
 <!-- Dynamic Typing Subtitle -->
 <a href="https://github.com/sajjaddy">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+adaptive+AI+systems+%26+full-stack+web+apps;Shipping+clean%2C+minimal+code+with+zero+bloat;Automating+workflows+with+LLMs%2C+n8n+%26+Make;Running+local+LLMs%2C+RAG+pipelines+%26+CV+utilities" alt="Typing SVG" />
